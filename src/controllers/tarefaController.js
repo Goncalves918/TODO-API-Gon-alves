@@ -7,7 +7,7 @@ const tarefaService = require("../services/tarefaService");
 // Lacuna: o status de sucesso de um GET.
 async function listar(req, res) {
   const tarefas = await tarefaService.listarTarefas();
-  res.status(____).json(tarefas);
+  res.status(200).json(tarefas);
 }
 
 // H02 — Buscar uma tarefa pelo id
@@ -18,7 +18,7 @@ async function buscarPorId(req, res) {
     res.status(____).json({ erro: "Tarefa nao encontrada" });
     return;
   }
-  res.status(200).json(tarefa);
+  res.status(____).json(tarefa);
 }
 
 // H03 — Cadastrar uma tarefa

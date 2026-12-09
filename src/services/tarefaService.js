@@ -6,7 +6,7 @@ const { db } = require("../config/db");
 // H01 — Listar as tarefas
 // Lacuna: o nome da tabela.
 async function listarTarefas() {
-  const [linhas] = await db.query("SELECT * FROM ____");
+  const [linhas] = await db.query("SELECT * FROM tarefas");
   return linhas;
 }
 
