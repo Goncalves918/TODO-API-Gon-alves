@@ -26,13 +26,13 @@ async function buscarPorId(req, res) {
 async function criar(req, res) {
   // H05 — Validar o titulo: tire o // das 4 linhas abaixo e complete as lacunas.
   // Lacunas: o campo que e obrigatorio e o status de "pedido errado".
-  // if (!req.body || !req.body.____) {
-  //   res.status(____).json({ erro: "O titulo e obrigatorio" });
-  //   return;
-  // }
+  if (!req.body || !req.body.titulo) {
+    res.status(400).json({ erro: "O titulo e obrigatorio" });
+    return;
+  }
 
   const novaTarefa = await tarefaService.criarTarefa(req.body);
-  res.status(____).json(novaTarefa);
+  res.status(201).json(novaTarefa);
 }
 
 // H04 — Apagar uma tarefa

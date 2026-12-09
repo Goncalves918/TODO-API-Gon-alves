@@ -22,7 +22,7 @@ async function buscarTarefaPorId(id) {
 async function criarTarefa(dados) {
   const [resultado] = await db.query(
     "INSERT INTO tarefas (titulo, status) VALUES (?, ?)",
-    [dados.____, dados.status || "a_fazer"],
+    [dados.titulo, dados.status || "a_fazer"],
   );
   return await buscarTarefaPorId(resultado.insertId);
 }
