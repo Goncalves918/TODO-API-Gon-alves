@@ -9,6 +9,8 @@ const validarId = require("../middlewares/validarId");
 const router = express.Router();
 
 // H06 — a rota GET / entra aqui.
+router.get("/", categoriaController.listar);
+
 
 // H07 — a rota GET /:id entra aqui.
 

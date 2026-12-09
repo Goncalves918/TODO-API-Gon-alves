@@ -6,7 +6,13 @@
 const categoriaService = require("../services/categoriaService");
 
 // H06 — a funcao listar entra aqui.
+async function listar(req, res) {
+  const categorias = await categoriaService.listarCategorias();
+  res.status(200).json(categorias);
+}
 
 // H07 — a funcao buscarPorId entra aqui.
 
-module.exports = {};
+module.exports = {
+    listar,
+};

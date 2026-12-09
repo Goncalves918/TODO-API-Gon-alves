@@ -6,7 +6,13 @@
 const { db } = require("../config/db");
 
 // H06 — a funcao listarCategorias entra aqui.
+async function listarCategorias() {
+  const [linhas] = await db.query("SELECT * FROM categorias");
+  return linhas;
+}
 
 // H07 — a funcao buscarCategoriaPorId entra aqui.
 
-module.exports = {};
+module.exports = {
+    listarCategorias,
+};
