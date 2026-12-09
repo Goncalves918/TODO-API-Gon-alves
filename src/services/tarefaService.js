@@ -13,7 +13,7 @@ async function listarTarefas() {
 // H02 — Buscar uma tarefa pelo id
 // Lacuna: a coluna que identifica cada tarefa.
 async function buscarTarefaPorId(id) {
-  const [linhas] = await db.query("SELECT * FROM tarefas WHERE ____ = ?", [id]);
+  const [linhas] = await db.query("SELECT * FROM tarefas WHERE id = ?", [id]);
   return linhas[0];
 }
 

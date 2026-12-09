@@ -9,7 +9,7 @@ const validarId = require("../middlewares/validarId");
 const router = express.Router();
 
 router.get("/", tarefaController.listar); // H01
-// router.get("/:id", validarId, tarefaController.____); // H02
+router.get("/:id", validarId, tarefaController.buscarPorId); // H02
 // router.post("/", tarefaController.____); // H03
 // router.delete("/:id", validarId, tarefaController.____); // H04
 

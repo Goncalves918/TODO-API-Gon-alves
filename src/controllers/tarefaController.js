@@ -15,10 +15,10 @@ async function listar(req, res) {
 async function buscarPorId(req, res) {
   const tarefa = await tarefaService.buscarTarefaPorId(req.params.id);
   if (!tarefa) {
-    res.status(____).json({ erro: "Tarefa nao encontrada" });
+    res.status().json({ erro: "Tarefa nao encontrada" });
     return;
   }
-  res.status(____).json(tarefa);
+  res.status(200).json(tarefa);
 }
 
 // H03 — Cadastrar uma tarefa
