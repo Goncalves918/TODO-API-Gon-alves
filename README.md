@@ -1,6 +1,6 @@
 # API de Tarefas
 
-**Aluno(a):** _(preencher)_
+**Aluno(a):** _Victor Gonçalves_
 
 API de tarefas feita com Node.js, Express e MySQL, no padrão MVC.
 
@@ -42,13 +42,13 @@ classDiagram
 
 # Acompanhamento do projeto
 
-**Quadro usado:** _(preencher: GitHub Projects ou Trello)_
+**Quadro usado:** _GitHub Projects_
 
 ## Sprint 1 — Tarefas (H01 a H03)
 
 ![Quadro no fim do Sprint 1](docs/sprint1-fim.png)
 
-**Placar do `npm run conferir`:** Sprint 1: _(preencher)_ de 4
+**Placar do `npm run conferir`:** Sprint 1: _4_ de 4
 
 ## Sprint 2 — Apagar, validar e categorias (H04 a H07)
 

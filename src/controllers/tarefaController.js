@@ -15,7 +15,7 @@ async function listar(req, res) {
 async function buscarPorId(req, res) {
   const tarefa = await tarefaService.buscarTarefaPorId(req.params.id);
   if (!tarefa) {
-    res.status().json({ erro: "Tarefa nao encontrada" });
+    res.status(404).json({ erro: "Tarefa nao encontrada" });
     return;
   }
   res.status(200).json(tarefa);
