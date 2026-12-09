@@ -12,7 +12,12 @@ async function listarCategorias() {
 }
 
 // H07 — a funcao buscarCategoriaPorId entra aqui.
+async function buscarCategoriaPorId(id) {
+  const [linhas] = await db.query("SELECT * FROM categorias WHERE id = ?", [id]);
+  return linhas[0];
+}
 
 module.exports = {
     listarCategorias,
+    buscarCategoriaPorId
 };

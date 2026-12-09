@@ -12,7 +12,16 @@ async function listar(req, res) {
 }
 
 // H07 — a funcao buscarPorId entra aqui.
+async function buscarPorId(req, res) {
+  const categoria = await categoriaService.buscarCategoriaPorId(req.params.id);
+  if (!categoria) {
+    res.status(404).json({ erro: "Categoria nao encontrada" });
+    return;
+  }
+  res.status(200).json(categoria);
+}
 
 module.exports = {
     listar,
+    buscarPorId
 };

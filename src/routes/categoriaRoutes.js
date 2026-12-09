@@ -13,5 +13,6 @@ router.get("/", categoriaController.listar);
 
 
 // H07 — a rota GET /:id entra aqui.
+router.get("/:id", validarId, categoriaController.buscarPorId);
 
 module.exports = router;
