@@ -11,6 +11,6 @@ const router = express.Router();
 router.get("/", tarefaController.listar); // H01
 router.get("/:id", validarId, tarefaController.buscarPorId); // H02
 router.post("/", tarefaController.criar);// H03
-// router.delete("/:id", validarId, tarefaController.____); // H04
+router.delete("/:id", validarId, tarefaController.deletar); // H04
 
 module.exports = router;

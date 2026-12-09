@@ -43,7 +43,7 @@ async function deletar(req, res) {
     res.status(404).json({ erro: "Tarefa nao encontrada" });
     return;
   }
-  res.status(____).send();
+  res.status(204).send();
 }
 
 module.exports = {

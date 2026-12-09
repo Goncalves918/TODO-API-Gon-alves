@@ -30,7 +30,7 @@ async function criarTarefa(dados) {
 // H04 — Apagar uma tarefa
 // Lacuna: o nome da tabela.
 async function deletarTarefa(id) {
-  const [resultado] = await db.query("DELETE FROM ____ WHERE id = ?", [id]);
+  const [resultado] = await db.query("DELETE FROM tarefas WHERE id = ?", [id]);
   return resultado.affectedRows > 0;
 }
 
