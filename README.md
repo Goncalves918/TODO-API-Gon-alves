@@ -54,8 +54,8 @@ classDiagram
 
 ![Quadro no fim do Sprint 2](docs/sprint2-fim.png)
 
-**Placar do `npm run conferir`:** Sprint 1: _(preencher)_ de 4 · Sprint 2: _(preencher)_ de 5
+**Placar do `npm run conferir`:** Sprint 1: _4_ de 4 · Sprint 2: _5_ de 5
 
 ## Reflexão final
 
-- **O que eu aprendi fazendo este projeto:** _(preencher)_
+- **O que eu aprendi fazendo este projeto:** Nesse Projeto eu aprendi que a organização é muito importante para fazer um banco de dados sem falhas, dar importancia na substítuição das palavras para que os códigos de certo, sobre as Validação das Categorias. 
